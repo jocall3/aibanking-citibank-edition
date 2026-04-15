@@ -1,0 +1,24 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "MoneyMovement_InterInstitutionPTPTransfer_RepeatingPayments_Digital_Domain_OpenAPI",
+    "description": "This API lets the customer remove Standing instructions for a specific transfer type/ payee type",
+    "version": "1.0.1"
+  },
+  "servers": [
+    {
+      "url": "https://127.0.0.1/openapi/v1/paymentInitiation/{accountId}/repeatingPayments"
+    }
+  ],
+  "paths": {
+    "/{transactionReferenceId}": {
+      "delete": {
+        "tags": [
+          "Money Movement_Transfers_Inter Institution PTP Transfer"
+        ],
+        "summary": "Delete the Standing Instruction for a Specific Transfer Type",
+        "operationId": "TerminatePaymentInitiationTransactionRepeatingPayments"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "MoneyMovement_InterInstitutionPTPTransfer_Digital_Domain_OpenAPI",
+    "description": "This API contains endpoints related to repeating payments.",
+    "version": "1.2.0"
+  },
+  "servers": [
+    {
+      "url": "https://127.0.0.1/openapi/v1/paymentInitiation/repeatingPayments"
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "Money Movement_Transfers_Inter Institution PTP Transfer"
+        ],
+        "summary": "Standing Instruction Inquiry for Specific Payment Type",
+        "operationId": "RetrieveRepeatingPayments"
+      },
+      "put": {
+        "tags": [
+          "Money Movement_Transfers_Inter Institution PTP Transfer"
+        ],
+        "summary": "Update Standing Instruction for Specific Transfer Type",
+        "operationId": "UpdateRepeatingPayments"
+      }
+    },
+    "/confirmation": {
+      "put": {
+        "tags": [
+          "Money Movement_Transfers_Inter Institution PTP Transfer"
+        ],
+        "summary": "Update Standing Instruction Confirmation",
+        "operationId": "ConfirmRepeatingPaymentsUpdate"
+      }
+    },
+    "/preprocess": {
+      "post": {
+        "tags": [
+          "Money Movement_Transfers_Inter Institution PTP Transfer"
+        ],
+        "summary": "Pre Process for Standing Instruction Update",
+        "operationId": "PreprocessRepeatingPaymentsUpdate"
+      }
+    }
+  }
+}

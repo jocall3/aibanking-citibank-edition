@@ -1,0 +1,24 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Customers_CustomerDemographics_Digital_Domain_OpenAPI",
+    "description": "This service is used to perform the operations on customer information.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://127.0.0.1/openapi/customers/customerDemographics/digital/v1"
+    }
+  ],
+  "paths": {
+    "/customerNames/details": {
+      "get": {
+        "tags": [
+          "Customers_Customer Master_Customer Demographics"
+        ],
+        "summary": "This API is used to retrieve customer particulars",
+        "operationId": "GetCustomerNameDetails"
+      }
+    }
+  }
+}
